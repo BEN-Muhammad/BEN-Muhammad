@@ -126,8 +126,8 @@ Stage / alternance en :
 
 ## 📫 Contact
 
-* LinkedIn : (à ajouter)
-* Email : (à ajouter)
+
+* Email : gayemouhammad18@gmail.com
 
 ---
 
