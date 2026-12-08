@@ -1,134 +1,234 @@
+
 # 👋 Mouhammad Gaye
 
-🎓 Master Big Data, Analyse & Business Intelligence
-🏫 Université Sorbonne Paris Nord
-📍 Paris
+🎓 Master 2 MBFA – Finance Responsable (FRIC)  
+🏛️ Université Paris 1 Panthéon-Sorbonne  
+💼 Data Analyst ESG | Groupama Paris Val de Loire  
+📍 Paris, France  
 
-🔎 À la recherche d’un **stage / alternance en Data / Big Data / Data Engineering**
-
----
-
-## 🚀 Profil
-
-Étudiant en Big Data avec une double formation en économie et data.
-
-Je développe des solutions basées sur la donnée en combinant :
-
-* 📊 Data Analysis & Business Intelligence
-* ⚙️ Data Engineering & Big Data
-* 📈 Modélisation statistique & économétrie
-
-🎯 Objectif : exploiter des données complexes pour produire des insights et construire des pipelines robustes
+**Finance | Data Science | Econometrics | ESG**
 
 ---
 
-## 🎓 Formation
+## 🚀 À propos de moi
 
-* Master Big Data, Analyse & Business Intelligence — Sorbonne Paris Nord
-* Licence Économie & Finance — Sorbonne Paris Nord
-* Licence Économie — UCAD (Sénégal)
-* Formation en Économie Quantitative (niveau Master)
+À la croisée de la finance, de l'économie et de la science des données, je m'intéresse particulièrement à la modélisation quantitative des risques et à l'intégration des enjeux ESG dans les décisions financières.
+
+Ma double formation en économie-finance et en Big Data me permet de développer des solutions combinant :
+
+- Finance quantitative et gestion des risques
+- Finance responsable et analyse ESG
+- Data Science et Machine Learning
+- Modélisation statistique et économétrique
+- Data Engineering et Business Intelligence
+
+Mon ambition est de transformer des données complexes en outils d'analyse et d'aide à la décision.
+
+---
+
+## 🎓 Parcours académique
+
+- **Master 2 MBFA – Finance Responsable (FRIC)**  
+  Université Paris 1 Panthéon-Sorbonne
+
+- **Master 1 – Big Data, Analyse & Business Intelligence**  
+  Université Sorbonne Paris Nord
+
+- **Licence – Économie, Finance et Entreprise**  
+  Université Sorbonne Paris Nord
+
+- **Master 1 – Économie et Finance Quantitative**  
+  Université Cheikh Anta Diop de Dakar — Major de promotion
+
+- **Licence – Économie**  
+  Université Cheikh Anta Diop de Dakar — 3ᵉ de promotion
+
+---
+
+## 💼 Expérience professionnelle
+
+### Data Analyst ESG — Groupama Paris Val de Loire
+
+- Analyse et traitement des données ESG
+- Construction et suivi des indicateurs de performance
+- Analyse des données relatives à l'empreinte carbone
+- Développement de tableaux de bord et reporting ESG
+- Contrôle de la qualité et de la cohérence des données
 
 ---
 
 ## 🛠️ Compétences techniques
 
-**Langages :**
-Python | SQL | R
+### Langages de programmation
 
-**Big Data & Data Engineering :**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
-* PySpark
-* Apache Kafka
-* HDFS
-* ETL pipelines
-* Data streaming
+### Data Science & Économétrie
 
-**Data & BI :**
+- Pandas, NumPy, SciPy
+- Scikit-learn, Statsmodels
+- Régressions et tests statistiques
+- Séries temporelles
+- Machine Learning et clustering
+- Analyse exploratoire des données
 
-* Kibana
-* Power BI
-* Elasticsearch
+### Finance & Risk Management
 
-**Autres :**
+- Analyse du risque financier
+- Analyse ESG et finance responsable
+- Analyse de la performance boursière
+- Volatilité, bêta, alpha et ratio de Sharpe
+- Analyse financière et économétrie appliquée
 
-* Machine Learning (clustering, bases NLP)
-* Analyse statistique
-* Data cleaning & transformation
+### Big Data & Data Engineering
 
-**Outils :**
-MySQL | Docker | Git | Jupyter
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
----
+- PySpark, HDFS
+- Elasticsearch
+- Pipelines ETL
+- Data Streaming
 
-## 📊 Projets clés
+### Data Visualization & Business Intelligence
 
-### ⚡ Big Data Streaming – Surveillance médicale
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-Pipeline temps réel (Kafka + Elasticsearch + Kibana)
-
-* Streaming de données
-* Détection d’anomalies
-* Dashboard temps réel
-
----
-
-### 🐘 PySpark – Analyse économique du Lamb
-
-* Traitement distribué
-* Transformations avancées
-* Optimisation Spark
-* Clustering (KMeans)
+- Matplotlib, Seaborn
+- Kibana
+- Excel
+- Dashboards interactifs
 
 ---
 
-### 🫀 Data Engineering – Pression artérielle
+## 📊 Projets sélectionnés
 
-* Pipeline ETL
-* Nettoyage des données
-* Visualisation Kibana
+### 🌱 S&P 500 — ESG & Financial Risk Analysis
+
+Analyse empirique de la relation entre le risque ESG, le risque financier et la performance boursière des entreprises du S&P 500.
+
+Projet académique collectif réalisé dans le cadre du Master 2 à Paris 1 Panthéon-Sorbonne.
+
+**Chiffres clés :**
+
+- 395 entreprises
+- 11 secteurs d'activité
+- 595 660 observations boursières
+- 18 régressions économétriques principales
+- 6 modules interactifs
+
+**Méthodologie :**
+
+- Collecte, nettoyage et intégration des données
+- Construction des indicateurs ESG et financiers
+- Analyse exploratoire et tests statistiques
+- Modélisation économétrique et tests de robustesse
+- Développement et déploiement d'un dashboard interactif
+
+**Technologies :** Python, Pandas, Statsmodels, Plotly, Streamlit
+
+[![GitHub](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/BEN-Muhammad/SP500-ESG-Financial-Risk)
+
+[![Dashboard](https://img.shields.io/badge/Live_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://sp500-esg-financial-risk.streamlit.app/)
 
 ---
 
-### 📈 Économétrie – CDP & Yuka
+### 🌬️ Économétrie — Énergie éolienne en France
 
-* Modélisation Logit / Probit
-* Analyse statistique
+Analyse économétrique des données énergétiques françaises sur la période 2010-2025.
 
----
+- Décomposition des séries temporelles
+- Tests de stationnarité ADF et KPSS
+- Modélisation VAR
+- Tests de causalité de Granger
 
-### 🗄️ SQL & BI – ClassicModels
-
-* SQL avancé
-* Analyse business
-* Visualisation Python
+**Technologies :** R, Économétrie, Séries temporelles
 
 ---
 
-### 🤖 ML Project – Clone → Adapt → Create
+### ⚡ Big Data Streaming — Surveillance médicale
 
-* Adaptation d’un projet open-source
-* Création dataset
-* Intégration pipeline ML
+Développement d'un pipeline de traitement de données en temps réel.
+
+- Streaming de données
+- Détection d'anomalies
+- Dashboard temps réel
+
+**Technologies :** Kafka, Elasticsearch, Kibana
 
 ---
 
-## 🎯 Objectif
+### 🐘 PySpark — Analyse économique du Lamb
 
-Stage / alternance en :
+- Traitement distribué des données
+- Transformations avancées
+- Optimisation Spark
+- Clustering K-Means
 
-* Data Engineer
-* Big Data
-* Data Analyst
-* BI
+**Technologies :** Python, PySpark, Machine Learning
+
+---
+
+### 🫀 Data Engineering — Pression artérielle
+
+- Construction d'un pipeline ETL
+- Nettoyage et transformation des données
+- Visualisation interactive
+
+**Technologies :** Python, Elasticsearch, Kibana
+
+---
+
+### 📈 Économétrie — CDP & Yuka
+
+- Modélisation Logit et Probit
+- Analyse statistique
+- Interprétation des résultats
+
+**Technologies :** R, Économétrie
+
+---
+
+### 🗄️ SQL & Business Intelligence — ClassicModels
+
+- Requêtes SQL avancées
+- Analyse de la performance commerciale
+- Analyse des ventes et des clients
+- Visualisation des résultats
+
+**Technologies :** SQL, MySQL, Python
+
+---
+
+### 🤖 Machine Learning — Clone, Adapt & Create
+
+- Adaptation d'un projet open source
+- Construction d'un jeu de données
+- Intégration d'un pipeline Machine Learning
+
+**Technologies :** Python, Scikit-learn
+
+---
+
+## 🔬 Centres d'intérêt et recherche
+
+- Modélisation prédictive des risques financiers
+- Intelligence artificielle appliquée à la finance et à l'assurance
+- Finance durable et risques climatiques
+- Économétrie financière
+- Robustesse et interprétabilité des modèles
 
 ---
 
 ## 📫 Contact
 
-
-* Email : gayemouhammad18@gmail.com
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gayemouhammad18@gmail.com)
 
 ---
 
-⭐ Disponible immédiatement pour opportunités
+*Connecting Finance, Data Science and Sustainable Development.*
