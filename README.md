@@ -227,7 +227,7 @@ Développement d'un pipeline de traitement de données en temps réel.
 
 ## 📫 Contact
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gayemouhammad18@gmail.com)
+[![Email]): gayemouhammad18@gmail.com
 
 ---
 
